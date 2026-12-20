@@ -161,233 +161,6 @@
       transform:translateY(-8px) rotate(-45deg);
     }
 
-    /* HERO */
-    .hero{ padding: 36px 0 12px; }
-    .hero-card{
-      border: 1px solid rgba(255,255,255,.12);
-      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
-      border-radius: 26px;
-      box-shadow: var(--shadow);
-      padding: 18px;
-      position: relative;
-      overflow:hidden;
-    }
-    .hero-card::before{
-      content:"";
-      position:absolute; inset:-2px;
-      background:
-        radial-gradient(700px 350px at 18% 10%, rgba(85,214,255,.18), transparent 55%),
-        radial-gradient(600px 340px at 90% 80%, rgba(255,79,216,.14), transparent 55%);
-      pointer-events:none;
-      z-index:0;
-    }
-    .hero-card > *{ position:relative; z-index:1; }
-    .kicker{
-      display:inline-flex;align-items:center;gap:10px;
-      padding: 8px 12px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.06);
-      color: var(--muted);
-      font-weight: 700;
-    }
-    h1{
-      margin: 12px 0 8px;
-      font-size: clamp(26px, 3.2vw, 40px);
-      letter-spacing: -0.02em;
-      line-height:1.1;
-    }
-    .sub{
-      margin:0;
-      color: var(--muted);
-      line-height:1.75;
-      max-width: 85ch;
-    }
-    .meta{
-      display:flex; flex-wrap:wrap; gap:10px;
-      margin-top: 14px;
-      color: var(--muted2);
-      font-weight: 650;
-    }
-    .pill{
-      display:inline-flex; align-items:center; gap:8px;
-      padding: 8px 10px;
-      border-radius: 14px;
-      background: rgba(255,255,255,.04);
-      border: 1px solid rgba(255,255,255,.10);
-      white-space:nowrap;
-    }
-
-    /* CONTENT */
-    .section-title{
-      margin: 20px 0 12px;
-      font-size: 20px;
-      font-weight: 900;
-      letter-spacing: -.01em;
-    }
-    .grid{
-      display:block;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 14px;
-      margin-top: 10px;
-    }
-    .card{
-      margin-bottom:22px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.05);
-      border-radius: var(--r);
-      padding: 14px;
-      box-shadow: 0 14px 50px rgba(0,0,0,.30);
-      transition: transform .16s ease, background .16s ease, border-color .16s ease;
-    }
-    .card:hover{
-      transform: translateY(-2px);
-      background: rgba(255,255,255,.07);
-      border-color: rgba(255,255,255,.18);
-    }
-    .head{
-      display:flex; align-items:flex-start; justify-content:space-between; gap:12px;
-      margin-bottom: 10px;
-    }
-    .title{
-      font-weight: 900;
-      letter-spacing: -0.01em;
-      line-height:1.25;
-      margin:0;
-      font-size: 17px;
-    }
-    .meta2{
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.65;
-      margin-top: 6px;
-    }
-    .tag{
-      font-size: 12px;
-      font-weight: 900;
-      padding: 8px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: rgba(255,255,255,.05);
-      color: rgba(234,240,255,.86);
-      white-space:nowrap;
-    }
-    .video-wrap{
-      position:relative;
-      width:100%;
-      aspect-ratio:16/9;
-      overflow:hidden;
-      border-radius:16px;
-      border:1px solid rgba(255,255,255,.12);
-      background:#000;
-      margin-top:12px;
-    }
-    .video-wrap iframe{
-      position:absolute;
-      inset:0;
-      width:100%;
-      height:100%;
-      border:0;
-    }
-    .actions{
-      display:flex; gap:10px; flex-wrap:wrap;
-      margin-top: 12px;
-    }
-    .linkbtn{
-      font-size: 12px;
-      font-weight: 900;
-      padding: 9px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.16);
-      background: rgba(255,255,255,.06);
-      transition: .15s ease;
-      white-space:nowrap;
-      display:inline-flex; align-items:center; gap:8px;
-    }
-    .linkbtn:hover{
-      background: rgba(255,255,255,.10);
-      transform: translateY(-1px);
-    }
-
-    footer{
-      padding: 26px 0 40px;
-      color: rgba(234,240,255,.55);
-      border-top: 1px solid rgba(255,255,255,.08);
-      margin-top: 22px;
-    }
-
-
-    .playlist-heading{
-      display:flex;
-      align-items:flex-end;
-      justify-content:space-between;
-      gap:20px;
-      margin:30px 0 14px;
-    }
-    .playlist-heading .section-title{
-      margin:5px 0 6px;
-      font-size:clamp(24px,3vw,34px);
-    }
-    .eyebrow{
-      color:var(--a);
-      font-size:11px;
-      font-weight:900;
-      letter-spacing:.16em;
-    }
-    .playlist-note{
-      margin:0;
-      color:var(--muted);
-      line-height:1.6;
-    }
-    .playlist-count{
-      flex:0 0 auto;
-      color:var(--muted2);
-      font-size:13px;
-      font-weight:750;
-    }
-
-    .spotify-list{min-width:0}
-    .spotify-row{
-
-      display:grid;
-      grid-template-columns:minmax(360px,48%) minmax(0,1fr);
-      align-items:center;
-      gap:24px;
-      padding:24px 0;
-      border-top:1px solid var(--border);
-    }
-    .track-video{
-      width:100%;
-      aspect-ratio:16/9;
-      min-height:200px;
-      background:black;
-      border-radius:14px;
-      overflow:hidden;
-      position:relative;
-    }
-    .track-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .track-info{overflow-wrap:anywhere}
-    .topic{border-top:1px solid var(--border)}
-    .topic summary{cursor:pointer;padding:19px 4px;color:var(--a);font-weight:750;line-height:1.5}
-    .topic summary small{display:inline-block;color:var(--muted);margin-left:10px}
-    .topic .track-info p{font-size:16px;color:var(--text)}
-    .topic[open] summary{background:rgba(85,214,255,.05)}
-    .track-info h3{font-size:clamp(18px,2vw,23px);line-height:1.35;margin:8px 0}
-    .track-info p{color:var(--muted);line-height:1.5;margin:0 0 14px}
-    .play-button{
-      display:inline-flex;align-items:center;justify-content:center;gap:8px;
-      min-height:46px;padding:10px 18px;border-radius:24px;
-      font-size:14px;font-weight:800;color:#071019;background:var(--a);
-    }
-    .play-button:hover{background:#a6edff}
-    :focus-visible{outline:3px solid white;outline-offset:3px}
-    @media(max-width:800px){
-      .playlist-heading{display:block}
-      .playlist-count{display:block;margin-top:8px}
-      .spotify-row{grid-template-columns:minmax(0,1fr);gap:16px}
-      .play-button{width:100%}
-      h1{font-size:clamp(24px,7vw,38px);overflow-wrap:anywhere}
-    }
     @media(max-height:480px){header.nav{position:relative}}
     @media (max-width: 1120px){
       .hamburger{ display:flex; }
@@ -445,7 +218,49 @@
     @media (prefers-reduced-motion: reduce){
       .navlinks.open{ animation:none; }
     }
-  </style>
+  
+main{padding:32px 0 60px}
+h1,h2,h3,p{margin:0;line-height:1.4}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.04em}
+small,.hint{color:#b4c0db;font-size:13px;line-height:1.55}
+.tag{color:var(--a);font-size:11px;letter-spacing:.15em;font-weight:800}
+.courses,.desk{display:grid;gap:18px;margin:20px 0;grid-template-columns:1fr 1fr}
+main button,.ext{color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer;background:#141c33;border:1px solid var(--border);border-radius:12px;padding:12px;min-height:46px}
+main button:hover,.ext:hover,summary:hover{background:#202e49}
+button:disabled{opacity:.45;cursor:default}
+.course{text-align:left;padding:18px;background:linear-gradient(120deg,#161e39,#10152a);border-radius:18px}
+.course[aria-pressed=true]{border-color:var(--a);background:linear-gradient(120deg,#12344c,#1e2045)}
+.course strong{font-size:18px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+progress{appearance:none;width:100%;display:block;border:0;background:#36405d;height:7px;border-radius:8px;overflow:hidden;margin:15px 0 8px}
+progress::-webkit-progress-bar{background:#36405d}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#53dcff,#ac90ff)}
+progress::-moz-progress-bar{background:#53dcff}
+.desk{grid-template-columns:minmax(0,1.9fr) minmax(320px,1fr);align-items:start}
+.watch,aside{background:#0f162b;border:1px solid var(--border);border-radius:18px;overflow:hidden;min-width:0}
+#screen{aspect-ratio:16/9;min-height:200px;background:#02040a}
+iframe{width:100%;height:100%;border:0;display:block}
+.pad{padding:20px}
+h2{font-size:clamp(19px,2vw,24px);margin:8px 0}
+#subtitle{color:#c6d2eb;line-height:1.6}
+.controls{margin:18px 0;display:flex;gap:8px;flex-wrap:wrap}
+.controls>*{flex:auto;text-align:center}
+#done{background:#71defd;color:#08172b}
+#done[aria-pressed=true]{background:#81ebbd}
+.ext{display:inline-flex;align-items:center}
+aside h3{font-size:17px}
+#list{max-height:560px;overflow:auto;scrollbar-color:#506489 transparent}
+summary{cursor:pointer;padding:16px;font-size:14px;font-weight:700;line-height:1.5;border-top:1px solid var(--border)}
+summary small{float:right;margin-left:8px}
+.lesson{width:100%;display:flex;gap:12px;text-align:left;align-items:center;background:#0a1021;border:0;border-radius:0;padding:14px 16px;line-height:1.45}
+.lesson small{display:block;font-size:12px}
+.lesson b{color:#79e5cf;font-size:17px}
+.lesson[aria-current=true]{background:#15334c;box-shadow:inset 3px 0 var(--a)}
+:focus-visible{outline:3px solid #ffd987;outline-offset:-3px}
+#screen{scroll-margin-top:85px}
+@media(max-width:900px){.desk{grid-template-columns:1fr}#list{max-height:none}.nav{position:relative}#screen{scroll-margin-top:8px}}
+@media(max-width:600px){.courses{grid-template-columns:1fr;gap:10px}.course,.pad{padding:14px}.course strong{font-size:16px}main{padding-top:18px}.controls button{font-size:13px;padding:9px}#done{order:-1;flex-basis:100%}}
+</style>
 </head>
 
 <body>
@@ -478,1353 +293,503 @@
     </div>
   </header>
 
-  <main class="container hero">
-    <div class="hero-card">
-      <div class="kicker"><i class="fa-brands fa-youtube"></i> Learning Videos</div>
-      <h1>Video Pembelajaran</h1>
-      <p class="sub">
-        Halaman ini memuat video pembelajaran sebagai pendamping materi perkuliahan.
-        Video dapat digunakan untuk belajar mandiri, penguatan konsep, pengayaan materi,
-        dan persiapan sebelum maupun setelah pertemuan di kelas.
-      </p>
 
-      <div class="meta">
-        <span class="pill"><i class="fa-solid fa-school"></i> FEB UNDIP</span>
-        <span class="pill"><i class="fa-solid fa-circle-play"></i> Video Pembelajaran</span>
-        <span class="pill"><i class="fa-solid fa-book-open-reader"></i> Belajar Mandiri</span>
+<main class="container">
+  <span class="tag">FEB UNDIP · VIDEO PEMBELAJARAN</span>
+  <h1>Kursus saya</h1>
+  <div class="courses" id="courses"></div>
+  <div class="desk">
+    <section class="watch">
+      <div id="screen"></div>
+      <div class="pad">
+        <span class="tag" id="part"></span>
+        <h2 id="heading"></h2><p id="subtitle"></p>
+        <div class="controls">
+          <button id="prev">← Sebelumnya</button>
+          <button id="done"></button>
+          <button id="next">Berikutnya →</button>
+        </div>
+        <div class="line"><a class="ext" id="youtube" target="_blank" rel="noopener">Buka di YouTube ↗</a>
+        <a href="#contents" style="color:var(--a);font-size:14px">Lihat daftar materi ↓</a></div>
       </div>
-    </div>
-
-    
-    <div class="playlist-heading">
-      <div>
-        <span class="eyebrow">KOLEKSI VIDEO</span>
-        <h2 class="section-title">Ekonomi Pembangunan II</h2>
-        <p class="playlist-note">Tekan tombol putar untuk menonton di halaman ini atau buka video langsung di YouTube.</p>
-      </div>
-      <span class="playlist-count">2 video</span>
-    </div>
-
-    <section class="spotify-list" aria-label="Daftar video pembelajaran">
-      <!-- Salin satu blok article hingga tag penutupnya. Ganti ID video di src dan href, title, judul dan deskripsi. -->
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/SuRXK7UYVtA?playsinline=1&amp;controls=1"
-            title="Ekonomi Pembangunan II - Teori Pertumbuhan Ekonomi R. Solow"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonomi Pembangunan II - Teori Pertumbuhan Ekonomi R. Solow</h3>
-          <p>Akumulasi Modal dan Full Unemployment</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=SuRXK7UYVtA" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/5FY0-lNyQzc?playsinline=1&amp;controls=1"
-            title="Ekonomi Pembangunan II - Ide Dasar Pertumbuhan Dewasa Ini"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonomi Pembangunan II - Ide Dasar Pertumbuhan Dewasa Ini</h3>
-          <p>Video pembelajaran Ekonomi Pembangunan II</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=5FY0-lNyQzc" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-
-      <!-- TAMBAH VIDEO BARU DI SINI -->
     </section>
-
-    <div class="playlist-heading">
-      <div>
-        <span class="eyebrow">KOLEKSI VIDEO</span>
-        <h2 class="section-title">Ekonometrika II</h2>
-        <p class="playlist-note">Pilih topik untuk melihat materi dan pembahasan soal.</p>
-      </div>
-      <span class="playlist-count">65 video</span>
-    </div>
-    <section class="spotify-list" aria-label="Ekonometrika II">
-      <details class="topic">
-        <summary>Regresi Respons Kualitatif <small>11 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/reVF7pawLio?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Linear Probability Model — Keterbatasan Pertama"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Linear Probability Model</h3>
-          <p>Keterbatasan Pertama</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=reVF7pawLio" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/2zZFrSrsfXQ?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Linear Probability Model — Keterbatasan Kedua"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Linear Probability Model</h3>
-          <p>Keterbatasan Kedua</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=2zZFrSrsfXQ" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/yjLThPDJ0y8?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Linear Probability Model — Keterbatasan Ketiga"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Linear Probability Model</h3>
-          <p>Keterbatasan Ketiga</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=yjLThPDJ0y8" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/RDlpLejdoQk?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Model Linier dan Nonlinier Discrete Models (Ide Dasar Logit dan Probit)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Model Linier dan Nonlinier Discrete Models (Ide Dasar Logit dan Probit)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=RDlpLejdoQk" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/vOiJ2-NDDrY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Konsep Dasar Fungsi Logit"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Konsep Dasar Fungsi Logit</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=vOiJ2-NDDrY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/ep_8cr6dN0w?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Konsep Dasar Fungsi Probit"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Konsep Dasar Fungsi Probit</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=ep_8cr6dN0w" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/6SStVmy5dzE?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Interpretasi Koefisien pada Fungsi Estimasi LPM, Logit dan Probit"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Interpretasi Koefisien pada Fungsi Estimasi LPM, Logit dan Probit</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=6SStVmy5dzE" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/L5IGbFL-sTE?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Apa saja Estimator yang dipakai dalam LDV?"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Apa saja Estimator yang dipakai dalam LDV?</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=L5IGbFL-sTE" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/99dikNEzuGg?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Estimator Least Squares untuk LDV"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Estimator Least Squares untuk LDV</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=99dikNEzuGg" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/g5iEjuBIkYI?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Estimator Maximum Likelihood untuk LDV"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Estimator Maximum Likelihood untuk LDV</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=g5iEjuBIkYI" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/hNCrG-xkXnc?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Respons Kualitatif — Kelanjutan dari Fungsi Logit yaitu Log Odds Ratio"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Respons Kualitatif</h3>
-          <p>Kelanjutan dari Fungsi Logit yaitu Log Odds Ratio</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=hNCrG-xkXnc" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-      <details class="topic">
-        <summary>Model Runtut Waktu <small>17 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/I4-msqPWv1E?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Dasar Runtut Waktu — Reviu Dasar terkait Dekomposisi Runtut Waktu"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Dasar Runtut Waktu</h3>
-          <p>Reviu Dasar terkait Dekomposisi Runtut Waktu</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=I4-msqPWv1E" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/PiM4AR5ivxY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Dasar Runtut Waktu — Memahami Level, Difference, dan Pertumbuhan"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Dasar Runtut Waktu</h3>
-          <p>Memahami Level, Difference, dan Pertumbuhan</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=PiM4AR5ivxY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/T0c21p6ozSo?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Dasar Runtut Waktu — Memahami Stasioneritas, Autokovarians, dan Autokorelasi"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Dasar Runtut Waktu</h3>
-          <p>Memahami Stasioneritas, Autokovarians, dan Autokorelasi</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=T0c21p6ozSo" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/0Sc2-K1iu7o?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Dasar Runtut Waktu — Memahami White Noise dan Random Walk, Stasioneritas, Sifat Rata-rata, dan Varians"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Dasar Runtut Waktu</h3>
-          <p>Memahami White Noise dan Random Walk, Stasioneritas, Sifat Rata-rata, dan Varians</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=0Sc2-K1iu7o" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/xJy8K0a29WU?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Dasar Runtut Waktu — Ide Dasar Persistensi dan Unit Root"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Dasar Runtut Waktu</h3>
-          <p>Ide Dasar Persistensi dan Unit Root</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=xJy8K0a29WU" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/ZLyGWqbh1I4?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Tiga Jenis Autoregresif dan Nilai Harapannya"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Tiga Jenis Autoregresif dan Nilai Harapannya</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=ZLyGWqbh1I4" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/9KuFzlgIzP4?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Kembali ke dasar AR(1) tentang menderivasi Nilai Harapan (Expected Value) dan Varians"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Kembali ke dasar AR(1) tentang menderivasi Nilai Harapan (Expected Value) dan Varians</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=9KuFzlgIzP4" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/m382x5GP4M4?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Kembali ke dasar AR(1) tentang Autokovarians dan Autokorelasi"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Kembali ke dasar AR(1) tentang Autokovarians dan Autokorelasi</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=m382x5GP4M4" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/692nmnKLTf0?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Kembali ke dasar AR(2) tentang menderivasi Nilai Harapan (Expected Value) dan Varians"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Kembali ke dasar AR(2) tentang menderivasi Nilai Harapan (Expected Value) dan Varians</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=692nmnKLTf0" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/JOiTqrkoaT0?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Kembali ke dasar AR(2) tentang Autokovarians dan Autokorelasi dan Yule–Walker Dasar"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Kembali ke dasar AR(2) tentang Autokovarians dan Autokorelasi dan Yule–Walker Dasar</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=JOiTqrkoaT0" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/SzN2D_w1Bag?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Kembali ke dasar AR(p), Yule–Walker, dan Lag Operator"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Kembali ke dasar AR(p), Yule–Walker, dan Lag Operator</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=SzN2D_w1Bag" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/vuJ2AHlq3wE?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Autoregresif — Uji Akar Unit pada AR(1) dan AR(p)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Autoregresif</h3>
-          <p>Uji Akar Unit pada AR(1) dan AR(p)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=vuJ2AHlq3wE" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/Z_DfiToQNXQ?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Moving Average dan ARIMA — Pengantar Moving Average MA(q)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Moving Average dan ARIMA</h3>
-          <p>Pengantar Moving Average MA(q)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=Z_DfiToQNXQ" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/b7Cyz-KBhOk?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Moving Average dan ARIMA — Moving Average(q) tentang Varians, Autokovarians, dan Autokorelasi"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Moving Average dan ARIMA</h3>
-          <p>Moving Average(q) tentang Varians, Autokovarians, dan Autokorelasi</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=b7Cyz-KBhOk" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/MrbFFT8MKgM?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Moving Average dan ARIMA — Invertibilitas"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Moving Average dan ARIMA</h3>
-          <p>Invertibilitas</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=MrbFFT8MKgM" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/h4iHGjtnZM0?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Moving Average dan ARIMA — ARMA dan ARIMA"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Moving Average dan ARIMA</h3>
-          <p>ARMA dan ARIMA</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=h4iHGjtnZM0" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/G9A9ITSb7aw?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model ARCH — Pengantar ARCH"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model ARCH</h3>
-          <p>Pengantar ARCH</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=G9A9ITSb7aw" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-      <details class="topic">
-        <summary>ARDL, Peramalan, dan Kointegrasi <small>14 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/-oOnaMx_LGw?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Mengapa terjadi Kelambanan? Ide Dasar AR, ARDL, dan DL"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Mengapa terjadi Kelambanan? Ide Dasar AR, ARDL, dan DL</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=-oOnaMx_LGw" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/LHzMEyCZdyg?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Distributed Lag, Pengganda, dan Bobot Lag"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Distributed Lag, Pengganda, dan Bobot Lag</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=LHzMEyCZdyg" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/Zp3b7H2Zlf4?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Dasar-Dasar Lag, Mean Lag, Median Lag, dan Optimum Lag"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Dasar-Dasar Lag, Mean Lag, Median Lag, dan Optimum Lag</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=Zp3b7H2Zlf4" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/QHTTLBsCCEM?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Spesifikasi Model dan Operator Lag"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Spesifikasi Model dan Operator Lag</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=QHTTLBsCCEM" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/WeGtSJoSAJw?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Derivasi Multiplier Jangka Pendek dan Panjang"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Derivasi Multiplier Jangka Pendek dan Panjang</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=WeGtSJoSAJw" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/2UX_USQ0W4M?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Interpretasi Multiplier Jangka Pendek dan Panjang"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Interpretasi Multiplier Jangka Pendek dan Panjang</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=2UX_USQ0W4M" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/K4nfibwPXGA?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Perhitungan Multiplier, Mean, dan Median Lag"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Perhitungan Multiplier, Mean, dan Median Lag</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=K4nfibwPXGA" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/1gEEzkr1Tro?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Model Dinamis dan ARDL — Asumsi Gauss–Markov pada Model Runtut Waktu"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Model Dinamis dan ARDL</h3>
-          <p>Asumsi Gauss–Markov pada Model Runtut Waktu</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=1gEEzkr1Tro" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/6EoAnLaMzwE?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Peramalan Runtut Waktu — Estimasi MSFE dan Interval Peramalan"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Peramalan Runtut Waktu</h3>
-          <p>Estimasi MSFE dan Interval Peramalan</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=6EoAnLaMzwE" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/bL0sWXGuRuE?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Peramalan Runtut Waktu — Menghitung dan Memahami Interval Peramalan"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Peramalan Runtut Waktu</h3>
-          <p>Menghitung dan Memahami Interval Peramalan</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=bL0sWXGuRuE" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/SsBCb839SNY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Peramalan Runtut Waktu — Pemilihan Lag dengan Uji t, Uji F, AIC, dan BIC"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Peramalan Runtut Waktu</h3>
-          <p>Pemilihan Lag dengan Uji t, Uji F, AIC, dan BIC</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=SsBCb839SNY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/YLKftM6bD2Y?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Pemilihan Lag — Uji t, Uji F, AIC, dan BIC"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Pemilihan Lag</h3>
-          <p>Uji t, Uji F, AIC, dan BIC</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=YLKftM6bD2Y" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/S5sO6l6OVyo?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Kointegrasi dan ECM — Error Correction Model"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Kointegrasi dan ECM</h3>
-          <p>Error Correction Model</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=S5sO6l6OVyo" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/JIHhb2-Faxs?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Kointegrasi dan ECM — Praktikum ARDL dan ECM dengan Stata"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Kointegrasi dan ECM</h3>
-          <p>Praktikum ARDL dan ECM dengan Stata</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=JIHhb2-Faxs" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-      <details class="topic">
-        <summary>VAR dan VECM <small>9 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/lTUQ8hcTeLo?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Perbedaan VAR Reduksi dan VAR Struktural"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Perbedaan VAR Reduksi dan VAR Struktural</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=lTUQ8hcTeLo" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/a-k8FIqs3tM?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Bentuk Matriks dan Transformasi VAR Struktural ke Reduksi"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Bentuk Matriks dan Transformasi VAR Struktural ke Reduksi</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=a-k8FIqs3tM" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/Py7VVZ8HQMA?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Menguji Stabilitas VAR dengan Akar Karakteristik"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Menguji Stabilitas VAR dengan Akar Karakteristik</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=Py7VVZ8HQMA" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/L0VXHJHmbsg?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Menghitung Mean serta Memahami Varians dan Autokorelasi"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Menghitung Mean serta Memahami Varians dan Autokorelasi</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=L0VXHJHmbsg" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/6po9USB1Q7I?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Menghitung dan Membaca Impulse Response Function (IRF)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Menghitung dan Membaca Impulse Response Function (IRF)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=6po9USB1Q7I" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/zB6ZEH_zlVQ?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Memahami Forecast Error Variance Decomposition (FEVD)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Memahami Forecast Error Variance Decomposition (FEVD)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=zB6ZEH_zlVQ" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/zmfXQgbDOrg?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Uji Kointegrasi Johansen dan Model Koreksi Kesalahan"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Uji Kointegrasi Johansen dan Model Koreksi Kesalahan</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=zmfXQgbDOrg" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/T1eB6ZurES0?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Uji Kausalitas Granger dan Contoh Perhitungannya"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Uji Kausalitas Granger dan Contoh Perhitungannya</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=T1eB6ZurES0" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/clq2RztGAlw?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - VAR dan VECM — Praktikum VAR dan VECM dengan Stata"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - VAR dan VECM</h3>
-          <p>Praktikum VAR dan VECM dengan Stata</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=clq2RztGAlw" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-      <details class="topic">
-        <summary>Regresi Panel Dinamis <small>1 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/RVMnro8GQ3A?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Regresi Panel Dinamis — Generalized Method of Moments (GMM)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Regresi Panel Dinamis</h3>
-          <p>Generalized Method of Moments (GMM)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=RVMnro8GQ3A" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-      <details class="topic">
-        <summary>Pembahasan Soal <small>13 video</small></summary>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/-vl_ayPPKEU?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Regresi Panel Dinamis GMM — Latihan 10.1 Soal 1–3"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Regresi Panel Dinamis GMM</h3>
-          <p>Latihan 10.1 Soal 1–3</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=-vl_ayPPKEU" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/ETBGYLrNmWY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Regresi Panel Dinamis GMM — Latihan 10.2 Soal 1–3"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Regresi Panel Dinamis GMM</h3>
-          <p>Latihan 10.2 Soal 1–3</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=ETBGYLrNmWY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/vthdrZf40xk?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Regresi Respons Kualitatif — Latihan 11.1 Nomor 1-3"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Regresi Respons Kualitatif</h3>
-          <p>Latihan 11.1 Nomor 1-3</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=vthdrZf40xk" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/FxQPqtTYCE0?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Regresi Respons Kualitatif — Latihan 11.2 Nomor 1-3"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Regresi Respons Kualitatif</h3>
-          <p>Latihan 11.2 Nomor 1-3</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=FxQPqtTYCE0" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/K6Bpp_iI-7Y?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Runtut Waktu dan Peramalan — Soal Nomor 1 (Bagian 1)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Runtut Waktu dan Peramalan</h3>
-          <p>Soal Nomor 1 (Bagian 1)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=K6Bpp_iI-7Y" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/C5GSDrcO9QY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Runtut Waktu dan Peramalan — Soal Nomor 1 (Bagian 2)"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Runtut Waktu dan Peramalan</h3>
-          <p>Soal Nomor 1 (Bagian 2)</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=C5GSDrcO9QY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/nkU6JJg4D6E?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Runtut Waktu dan Peramalan — Soal Nomor 2"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Runtut Waktu dan Peramalan</h3>
-          <p>Soal Nomor 2</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=nkU6JJg4D6E" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/2FfzD6AKUtY?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Runtut Waktu dan Peramalan — Soal Nomor 3"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Runtut Waktu dan Peramalan</h3>
-          <p>Soal Nomor 3</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=2FfzD6AKUtY" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/D7kB-Vx1KuQ?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Model Dinamis dan Kointegrasi — Latihan 13.1 Soal Nomor 1 dan 2"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Model Dinamis dan Kointegrasi</h3>
-          <p>Latihan 13.1 Soal Nomor 1 dan 2</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=D7kB-Vx1KuQ" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/Y0GWW--83Fw?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Model Dinamis dan Kointegrasi — Latihan 13.1 Soal Nomor 3 dan 4"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Model Dinamis dan Kointegrasi</h3>
-          <p>Latihan 13.1 Soal Nomor 3 dan 4</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=Y0GWW--83Fw" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/jz-ACAll--U?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan Model Dinamis dan Kointegrasi — Latihan 13.2 Soal Nomor 1–4"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan Model Dinamis dan Kointegrasi</h3>
-          <p>Latihan 13.2 Soal Nomor 1–4</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=jz-ACAll--U" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/Rf_rIuZKu2s?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan VAR dan VECM — Latihan 14.1 Nomor 1–4"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan VAR dan VECM</h3>
-          <p>Latihan 14.1 Nomor 1–4</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=Rf_rIuZKu2s" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      <article class="spotify-row">
-
-        <div class="track-video">
-          <iframe loading="lazy"
-            src="https://www.youtube.com/embed/P8VwqXYIf88?playsinline=1&amp;controls=1"
-            title="Ekonometrika II - Latihan VAR dan VECM — Latihan 14.2 Nomor 1–4"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; fullscreen; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </div>
-
-        <div class="track-info">
-          <h3>Ekonometrika II - Latihan VAR dan VECM</h3>
-          <p>Latihan 14.2 Nomor 1–4</p>
-
-          <a class="play-button" href="https://www.youtube.com/watch?v=P8VwqXYIf88" target="_blank" rel="noopener" ><span aria-hidden="true">▶</span> Buka di YouTube</a>
-        </div>
-      </article>
-      </details>
-    </section>
-    <footer>
-      <div class="container">© <span id="year"></span> Moh Najikhul Fajri · Video Pembelajaran</div>
-    </footer>
-  </main>
-
-  <script>
-    document.querySelectorAll(".spotify-list").forEach(list => {
-      list.previousElementSibling.querySelector(".playlist-count").textContent = list.querySelectorAll("article").length + " video";
-      list.querySelectorAll(".topic").forEach(group => {
-        group.querySelector("small").textContent = group.querySelectorAll("article").length + " video";
-      });
-    });
+    <aside id="contents">
+      <div class="pad line"><h3>Daftar materi</h3><button id="expand">Buka semua</button></div>
+      <div id="list"></div>
+    </aside>
+  </div>
+  <p class="hint" id="notice" role="status">Progres dihitung dari video yang selesai dan disimpan di browser ini. Jika menonton di YouTube, pilih “Tandai selesai” setelah kembali.</p>
+</main>
+<script>
+const courses=[
+  [
+    "Ekonometrika II",
+    [
+      [
+        "Regresi Respons Kualitatif",
+        [
+          [
+            "reVF7pawLio",
+            "Linear Probability Model",
+            "Keterbatasan Pertama"
+          ],
+          [
+            "2zZFrSrsfXQ",
+            "Linear Probability Model",
+            "Keterbatasan Kedua"
+          ],
+          [
+            "yjLThPDJ0y8",
+            "Linear Probability Model",
+            "Keterbatasan Ketiga"
+          ],
+          [
+            "RDlpLejdoQk",
+            "Regresi Respons Kualitatif",
+            "Model Linier dan Nonlinier Discrete Models (Ide Dasar Logit dan Probit)"
+          ],
+          [
+            "vOiJ2-NDDrY",
+            "Regresi Respons Kualitatif",
+            "Konsep Dasar Fungsi Logit"
+          ],
+          [
+            "ep_8cr6dN0w",
+            "Regresi Respons Kualitatif",
+            "Konsep Dasar Fungsi Probit"
+          ],
+          [
+            "6SStVmy5dzE",
+            "Regresi Respons Kualitatif",
+            "Interpretasi Koefisien pada Fungsi Estimasi LPM, Logit dan Probit"
+          ],
+          [
+            "L5IGbFL-sTE",
+            "Regresi Respons Kualitatif",
+            "Apa saja Estimator yang dipakai dalam LDV?"
+          ],
+          [
+            "99dikNEzuGg",
+            "Regresi Respons Kualitatif",
+            "Estimator Least Squares untuk LDV"
+          ],
+          [
+            "g5iEjuBIkYI",
+            "Regresi Respons Kualitatif",
+            "Estimator Maximum Likelihood untuk LDV"
+          ],
+          [
+            "hNCrG-xkXnc",
+            "Regresi Respons Kualitatif",
+            "Kelanjutan dari Fungsi Logit yaitu Log Odds Ratio"
+          ]
+        ]
+      ],
+      [
+        "Model Runtut Waktu",
+        [
+          [
+            "I4-msqPWv1E",
+            "Dasar Runtut Waktu",
+            "Reviu Dasar terkait Dekomposisi Runtut Waktu"
+          ],
+          [
+            "PiM4AR5ivxY",
+            "Dasar Runtut Waktu",
+            "Memahami Level, Difference, dan Pertumbuhan"
+          ],
+          [
+            "T0c21p6ozSo",
+            "Dasar Runtut Waktu",
+            "Memahami Stasioneritas, Autokovarians, dan Autokorelasi"
+          ],
+          [
+            "0Sc2-K1iu7o",
+            "Dasar Runtut Waktu",
+            "Memahami White Noise dan Random Walk, Stasioneritas, Sifat Rata-rata, dan Varians"
+          ],
+          [
+            "xJy8K0a29WU",
+            "Dasar Runtut Waktu",
+            "Ide Dasar Persistensi dan Unit Root"
+          ],
+          [
+            "ZLyGWqbh1I4",
+            "Model Autoregresif",
+            "Tiga Jenis Autoregresif dan Nilai Harapannya"
+          ],
+          [
+            "9KuFzlgIzP4",
+            "Model Autoregresif",
+            "Kembali ke dasar AR(1) tentang menderivasi Nilai Harapan (Expected Value) dan Varians"
+          ],
+          [
+            "m382x5GP4M4",
+            "Model Autoregresif",
+            "Kembali ke dasar AR(1) tentang Autokovarians dan Autokorelasi"
+          ],
+          [
+            "692nmnKLTf0",
+            "Model Autoregresif",
+            "Kembali ke dasar AR(2) tentang menderivasi Nilai Harapan (Expected Value) dan Varians"
+          ],
+          [
+            "JOiTqrkoaT0",
+            "Model Autoregresif",
+            "Kembali ke dasar AR(2) tentang Autokovarians dan Autokorelasi dan Yule–Walker Dasar"
+          ],
+          [
+            "SzN2D_w1Bag",
+            "Model Autoregresif",
+            "Kembali ke dasar AR(p), Yule–Walker, dan Lag Operator"
+          ],
+          [
+            "vuJ2AHlq3wE",
+            "Model Autoregresif",
+            "Uji Akar Unit pada AR(1) dan AR(p)"
+          ],
+          [
+            "Z_DfiToQNXQ",
+            "Moving Average dan ARIMA",
+            "Pengantar Moving Average MA(q)"
+          ],
+          [
+            "b7Cyz-KBhOk",
+            "Moving Average dan ARIMA",
+            "Moving Average(q) tentang Varians, Autokovarians, dan Autokorelasi"
+          ],
+          [
+            "MrbFFT8MKgM",
+            "Moving Average dan ARIMA",
+            "Invertibilitas"
+          ],
+          [
+            "h4iHGjtnZM0",
+            "Moving Average dan ARIMA",
+            "ARMA dan ARIMA"
+          ],
+          [
+            "G9A9ITSb7aw",
+            "Model ARCH",
+            "Pengantar ARCH"
+          ]
+        ]
+      ],
+      [
+        "ARDL, Peramalan, dan Kointegrasi",
+        [
+          [
+            "-oOnaMx_LGw",
+            "Model Dinamis dan ARDL",
+            "Mengapa terjadi Kelambanan? Ide Dasar AR, ARDL, dan DL"
+          ],
+          [
+            "LHzMEyCZdyg",
+            "Model Dinamis dan ARDL",
+            "Distributed Lag, Pengganda, dan Bobot Lag"
+          ],
+          [
+            "Zp3b7H2Zlf4",
+            "Model Dinamis dan ARDL",
+            "Dasar-Dasar Lag, Mean Lag, Median Lag, dan Optimum Lag"
+          ],
+          [
+            "QHTTLBsCCEM",
+            "Model Dinamis dan ARDL",
+            "Spesifikasi Model dan Operator Lag"
+          ],
+          [
+            "WeGtSJoSAJw",
+            "Model Dinamis dan ARDL",
+            "Derivasi Multiplier Jangka Pendek dan Panjang"
+          ],
+          [
+            "2UX_USQ0W4M",
+            "Model Dinamis dan ARDL",
+            "Interpretasi Multiplier Jangka Pendek dan Panjang"
+          ],
+          [
+            "K4nfibwPXGA",
+            "Model Dinamis dan ARDL",
+            "Perhitungan Multiplier, Mean, dan Median Lag"
+          ],
+          [
+            "1gEEzkr1Tro",
+            "Model Dinamis dan ARDL",
+            "Asumsi Gauss–Markov pada Model Runtut Waktu"
+          ],
+          [
+            "6EoAnLaMzwE",
+            "Peramalan Runtut Waktu",
+            "Estimasi MSFE dan Interval Peramalan"
+          ],
+          [
+            "bL0sWXGuRuE",
+            "Peramalan Runtut Waktu",
+            "Menghitung dan Memahami Interval Peramalan"
+          ],
+          [
+            "SsBCb839SNY",
+            "Peramalan Runtut Waktu",
+            "Pemilihan Lag dengan Uji t, Uji F, AIC, dan BIC"
+          ],
+          [
+            "YLKftM6bD2Y",
+            "Pemilihan Lag",
+            "Uji t, Uji F, AIC, dan BIC"
+          ],
+          [
+            "S5sO6l6OVyo",
+            "Kointegrasi dan ECM",
+            "Error Correction Model"
+          ],
+          [
+            "JIHhb2-Faxs",
+            "Kointegrasi dan ECM",
+            "Praktikum ARDL dan ECM dengan Stata"
+          ]
+        ]
+      ],
+      [
+        "VAR dan VECM",
+        [
+          [
+            "lTUQ8hcTeLo",
+            "VAR dan VECM",
+            "Perbedaan VAR Reduksi dan VAR Struktural"
+          ],
+          [
+            "a-k8FIqs3tM",
+            "VAR dan VECM",
+            "Bentuk Matriks dan Transformasi VAR Struktural ke Reduksi"
+          ],
+          [
+            "Py7VVZ8HQMA",
+            "VAR dan VECM",
+            "Menguji Stabilitas VAR dengan Akar Karakteristik"
+          ],
+          [
+            "L0VXHJHmbsg",
+            "VAR dan VECM",
+            "Menghitung Mean serta Memahami Varians dan Autokorelasi"
+          ],
+          [
+            "6po9USB1Q7I",
+            "VAR dan VECM",
+            "Menghitung dan Membaca Impulse Response Function (IRF)"
+          ],
+          [
+            "zB6ZEH_zlVQ",
+            "VAR dan VECM",
+            "Memahami Forecast Error Variance Decomposition (FEVD)"
+          ],
+          [
+            "zmfXQgbDOrg",
+            "VAR dan VECM",
+            "Uji Kointegrasi Johansen dan Model Koreksi Kesalahan"
+          ],
+          [
+            "T1eB6ZurES0",
+            "VAR dan VECM",
+            "Uji Kausalitas Granger dan Contoh Perhitungannya"
+          ],
+          [
+            "clq2RztGAlw",
+            "VAR dan VECM",
+            "Praktikum VAR dan VECM dengan Stata"
+          ]
+        ]
+      ],
+      [
+        "Regresi Panel Dinamis",
+        [
+          [
+            "RVMnro8GQ3A",
+            "Regresi Panel Dinamis",
+            "Generalized Method of Moments (GMM)"
+          ]
+        ]
+      ],
+      [
+        "Pembahasan Soal",
+        [
+          [
+            "-vl_ayPPKEU",
+            "Latihan Regresi Panel Dinamis GMM",
+            "Latihan 10.1 Soal 1–3"
+          ],
+          [
+            "ETBGYLrNmWY",
+            "Latihan Regresi Panel Dinamis GMM",
+            "Latihan 10.2 Soal 1–3"
+          ],
+          [
+            "vthdrZf40xk",
+            "Latihan Regresi Respons Kualitatif",
+            "Latihan 11.1 Nomor 1-3"
+          ],
+          [
+            "FxQPqtTYCE0",
+            "Latihan Regresi Respons Kualitatif",
+            "Latihan 11.2 Nomor 1-3"
+          ],
+          [
+            "K6Bpp_iI-7Y",
+            "Latihan Runtut Waktu dan Peramalan",
+            "Soal Nomor 1 (Bagian 1)"
+          ],
+          [
+            "C5GSDrcO9QY",
+            "Latihan Runtut Waktu dan Peramalan",
+            "Soal Nomor 1 (Bagian 2)"
+          ],
+          [
+            "nkU6JJg4D6E",
+            "Latihan Runtut Waktu dan Peramalan",
+            "Soal Nomor 2"
+          ],
+          [
+            "2FfzD6AKUtY",
+            "Latihan Runtut Waktu dan Peramalan",
+            "Soal Nomor 3"
+          ],
+          [
+            "D7kB-Vx1KuQ",
+            "Latihan Model Dinamis dan Kointegrasi",
+            "Latihan 13.1 Soal Nomor 1 dan 2"
+          ],
+          [
+            "Y0GWW--83Fw",
+            "Latihan Model Dinamis dan Kointegrasi",
+            "Latihan 13.1 Soal Nomor 3 dan 4"
+          ],
+          [
+            "jz-ACAll--U",
+            "Latihan Model Dinamis dan Kointegrasi",
+            "Latihan 13.2 Soal Nomor 1–4"
+          ],
+          [
+            "Rf_rIuZKu2s",
+            "Latihan VAR dan VECM",
+            "Latihan 14.1 Nomor 1–4"
+          ],
+          [
+            "P8VwqXYIf88",
+            "Latihan VAR dan VECM",
+            "Latihan 14.2 Nomor 1–4"
+          ]
+        ]
+      ]
+    ]
+  ],
+  [
+    "Ekonomi Pembangunan II",
+    [
+      [
+        "Pertumbuhan Ekonomi",
+        [
+          [
+            "SuRXK7UYVtA",
+            "Teori Pertumbuhan Ekonomi R. Solow",
+            "Akumulasi Modal dan Full Unemployment"
+          ],
+          [
+            "5FY0-lNyQzc",
+            "Ide Dasar Pertumbuhan Dewasa Ini",
+            "Video pembelajaran Ekonomi Pembangunan II"
+          ]
+        ]
+      ]
+    ]
+  ]
+];
+const el=id=>document.getElementById(id);
+const all=courses.map(([name,groups])=>groups.flatMap(([topic,items])=>items));
+const key='mnf.courses.v1';
+let state={finished:{},last:{}},ci=0,pos=0,player,serial=0;
+function warn(){el('notice').textContent='Penyimpanan browser tidak tersedia. Progres hanya berlaku selama halaman ini terbuka.'}
+try{const saved=JSON.parse(localStorage.getItem(key));if(saved?.finished && saved?.last)state=saved}catch{warn()}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{warn()}}
+function button(label,fn,cls){
+ const b=document.createElement('button');b.className=cls;b.textContent=label;b.onclick=fn;return b
+}
+courses.forEach(([name],i)=>{
+ const b=button('',()=>openCourse(i),'course');
+ b.innerHTML='<div class="line"><strong>'+name+'</strong><span class="tag"></span></div><progress aria-label="Progres '+name+'"></progress><div class="line"><small></small><span></span></div>';
+ el('courses').append(b)
+});
+function update(){
+ [...el('courses').children].forEach((b,i)=>{
+  const n=all[i].filter(([id])=>state.finished[id]).length,total=all[i].length;
+  b.setAttribute('aria-pressed',i===ci);
+  b.querySelector('.tag').textContent=i===ci?'DIPILIH':state.last[i]?'LANJUTKAN':'BUKA';
+  const bar=b.querySelector('progress');bar.max=total;bar.value=n;
+  b.querySelector('small').textContent=n+' dari '+total+' video selesai';
+  b.lastElementChild.lastElementChild.textContent=Math.round(n*100/total)+'%';
+ });
+ const finished=!!state.finished[all[ci][pos][0]];
+ el('done').textContent=finished?'✓ Selesai · Batalkan':'Tandai selesai';
+ el('done').setAttribute('aria-pressed',finished);
+ document.querySelectorAll('.lesson').forEach((b,i)=>{
+  b.setAttribute('aria-current',i===pos);
+  b.firstChild.textContent=state.finished[all[ci][i][0]]?'✓':i===pos?'▶':'○'
+ });
+ document.querySelectorAll('#list summary small').forEach((s,i)=>{
+  const items=courses[ci][1][i][1];
+  s.textContent=items.filter(([id])=>state.finished[id]).length+'/'+items.length
+ });
+}
+function mark(value){state.finished[all[ci][pos][0]]=value;save();update()}
+function connect(){
+ if(!window.YT?.Player||player)return;
+ const token=serial;
+ player=new YT.Player('film',{events:{onStateChange:e=>{if(serial===token&&e.data===0)mark(true)}}})
+}
+window.onYouTubeIframeAPIReady=connect;
+function show(i,scroll=true){
+ if(!all[ci][i])return;
+ pos=i;serial++;
+ if(player?.destroy)player.destroy();player=null;
+ const [id,title,sub]=all[ci][i];
+ state.last[ci]=id;save();
+ const name=courses[ci][0]+' - '+title;
+ el('heading').textContent=name;el('subtitle').textContent=sub;
+ el('part').textContent='VIDEO '+(i+1)+' DARI '+all[ci].length;
+ el('prev').disabled=i===0;el('next').disabled=i===all[ci].length-1;
+ el('youtube').href='https://www.youtube.com/watch?v='+id;
+ const f=document.createElement('iframe');f.id='film';f.title=name+' — '+sub;
+ f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen; web-share';f.allowFullscreen=true;
+ f.referrerPolicy='strict-origin-when-cross-origin';
+ f.src='https://www.youtube.com/embed/'+id+'?playsinline=1&controls=1&enablejsapi=1'+(location.protocol.startsWith('http')?'&origin='+encodeURIComponent(location.origin):'');
+ el('screen').replaceChildren(f);connect();
+ const row=document.querySelectorAll('.lesson')[i];row.parentElement.open=true;
+ update();
+ if(innerWidth>900){
+ const box=el('list');box.scrollTop+=row.getBoundingClientRect().top-box.getBoundingClientRect().top-68
+ }
+ if(scroll)el('screen').scrollIntoView({block:'start'})
+}
+function sync(){el('expand').textContent=document.querySelector('#list details:not([open])')?'Buka semua':'Tutup semua'}
+function openCourse(i,scroll=true){
+ ci=i;el('list').replaceChildren();let index=0;
+ courses[i][1].forEach(([topic,items])=>{
+  const group=document.createElement('details');group.ontoggle=sync;
+  const summary=document.createElement('summary');summary.append(document.createElement('small'),topic);group.append(summary);
+  items.forEach(([id,title,sub])=>{
+   const j=index++,b=button('',()=>show(j),'lesson');
+   const label=document.createElement('span'),small=document.createElement('small');
+   small.textContent=title;label.append(small,sub);b.append(document.createElement('b'),label);group.append(b)
+  });el('list').append(group)
+ });
+ show(Math.max(0,all[i].findIndex(([id])=>id===state.last[i])),scroll);sync()
+}
+el('expand').onclick=()=>{
+ const open=!!document.querySelector('#list details:not([open])');
+ document.querySelectorAll('#list details').forEach(d=>d.open=open);sync()
+};
+el('done').onclick=()=>mark(!state.finished[all[ci][pos][0]]);
+el('prev').onclick=()=>show(pos-1);el('next').onclick=()=>show(pos+1);
+openCourse(0,false);
     // ===== MOBILE / TABLET NAVIGATION =====
     const ham = document.getElementById("ham");
     const navlinks = document.getElementById("navlinks");
@@ -1865,7 +830,6 @@
       });
     }
 
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+</script>
+<script async src="https://www.youtube.com/iframe_api"></script>
+</body></html>
